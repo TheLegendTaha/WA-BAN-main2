@@ -16,30 +16,30 @@ def run_bash_script():
         if os.path.exists('request.sh'):
             subprocess.Popen(['bash', 'request.sh'], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         else:
-            print(Fore.YELLOW + "ملاحظة: ملف request.sh غير موجود، المتابعة بدونه.")
+            print(Fore.YELLOW + "Note: request.sh file not found, continuing without it.")
     except Exception as e:
         pass
 
 def show_about():
-    print(Fore.CYAN + "\nصفحة معلومات:")
-    print(Fore.YELLOW + "تم الإنشاء 2026/4/13 بواسطة الأسطورة طه")
-    print(Fore.GREEN + "أداة الحظر v1.1f-request-python3")
+    print(Fore.CYAN + "\nAbout Page:")
+    print(Fore.YELLOW + "Created by The Legend Taha 2026/4/13")
+    print(Fore.GREEN + "Ban tool v1.1f-request-python3")
     print(Fore.RED + """
          _____
         /     \\
-       | () () | *هجوم أرقام الواتساب*
-        \\  ^  / حظر أو إلغاء حظر ..
-         ||||| الأداة غير قانونية ..
-         ||||| نحن لسنا مسؤولين عن استخدامك لهذه الأداة.
+       | () () | *Whatsapp attack number*
+        \\  ^  / ban or unban ..
+         ||||| tool is illegal ..
+         ||||| We are not responsible for your use of this tool.
     """)
-    input("\nاضغط Enter للعودة إلى القائمة الرئيسية...")
+    input("\nPress Enter to go back to the main menu...")
     clear_screen()
 
 def run_whatsapp_tools():
     try:
         os.system('python whatsapp_tool.py')
     except FileNotFoundError:
-        print(Fore.RED + "خطأ: ملف whatsapp_tools.py غير موجود!")
+        print(Fore.RED + "Error: whatsapp_tools.py file not found!")
 
 def animate_text(text, delay=0.05):
     for char in text:
@@ -55,10 +55,10 @@ def main():
         print(Fore.GREEN + f"""
        ⢀⣠⣤⣤⣶⣶⣶⣶⣤⣤⣄⡀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⢀⣤⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣤⡀⠀⠀⠀⠀
-⠀⠀⠀⣴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⠀⠀{Fore.RED}⠀أداة الحظر {Fore.GREEN}⠀
+⠀⠀⠀⣴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⠀⠀{Fore.RED}⠀Ban tool {Fore.GREEN}⠀
 ⠀⢀⣾⣿⣿⣿⣿⡿⠟⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡀⠀
 ⠀⣾⣿⣿⣿⣿⣿⣧⠀⠀⠀⢹⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⠀
-⢠⣿⣿⣿⣿⣿⣿⣦⠀⠀⠀⣠⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡄{Fore.BLUE}[رقمي : +967776529019]{Fore.GREEN}⠀
+⢠⣿⣿⣿⣿⣿⣿⣦⠀⠀⠀⣠⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡄{Fore.BLUE}[My Number : +967776529019]{Fore.GREEN}⠀
 ⢸⣿⣿⣿⣿⣿⣿⣿⣦⠀⠀⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇
 ⠘⣿⣿⣿⣿⣿⣿⣿⣿⣷⣄⠀⠈⠻⢿⣿⠟⠉⠛⠿⣿⣿⣿⣿⣿⠃
 ⠀⢿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣄⡀⠀⠀⠀⠀⠀⠀⣼⣿⣿⣿⣿⡿⠀
@@ -68,21 +68,21 @@ def main():
 ⠠⠛⠛⠛⠉⠁⠀⠈⠙⠛⠛⠿⠿⠿⠿⠛⠛⠋⠁⠀{Fore.RED}⠀v1.1f-request-python3 {Fore.GREEN}
     """)
         
-        print(Fore.YELLOW + "1. بدء")
-        print(Fore.BLUE + "2. معلومات")
-        print(Fore.BLUE + "3. خروج")
+        print(Fore.YELLOW + "1. Start")
+        print(Fore.BLUE + "2. About")
+        print(Fore.BLUE + "3. Exit")
         
-        choice = input("\nأدخل اختيارك : ")
+        choice = input("\nEnter your choice : ")
         
         if choice == '1':
             run_whatsapp_tools()
         elif choice == '2':
             show_about()
         elif choice == '3':
-            print(Fore.RED + "جاري الخروج...")
+            print(Fore.RED + "Exiting...")
             break
         else:
-            print(Fore.RED + "اختيار غير صالح، حاول مرة أخرى.")
+            print(Fore.RED + "Invalid choice, please try again.")
 
 if __name__ == "__main__":
     main()
