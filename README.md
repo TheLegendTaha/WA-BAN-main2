@@ -18,7 +18,7 @@ pip install requests
 
 pip install colorama
 
-git clone https://github.com/TheLegendTaha/WA-BAN-main.git && cd WA-BAN-main
+git clone https://github.com/TheLegendTaha/WA-BAN-main2.git&& cd WA-BAN-main
 
 python main.py
 
